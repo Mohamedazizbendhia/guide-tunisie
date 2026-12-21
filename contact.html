@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html"
+        ><img
+          class="logo"
+          src="images/Flag_of_Tunisia.svg.webp"
+          alt="Guide-Tunisie"
+      /></a>
+      <div class="header-links">
+        <a href="index.html">Accueil</a>
+        <a href="destination.html">Destinations</a>
+        <a href="gastronomie.html">Gastronomie</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </header>
+    <main class="contact">
+      <h1>Contact et suggestions</h1>
+      <p class="intro">
+        Une question, une suggestion de destination ? Écrivez-nous. Les champs
+        marqués d'un * sont obligatoires.
+      </p>
+      <br />
+      <form action="confirmation.html" >
+        <div>
+          <label for="nom">Nom *</label
+          ><input
+            id="nom"
+            name="nom"
+            autocomplete="name"
+            required
+            minlength="2"
+          />
+        </div>
+        <div>
+          <label for="email">Adresse e-mail *</label
+          ><input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            placeholder="nom@exemple.com"
+          />
+        </div>
+        <div>
+          <label for="sujet">Sujet</label><input id="sujet" name="sujet" />
+        </div>
+        <div>
+          <label for="message">Message *</label
+          ><textarea
+            id="message"
+            name="message"
+            rows="6"
+            required
+            minlength="10"
+          ></textarea>
+        </div>
+        <button class="botton" type="submit">Envoyer le message</button>
+      </form>
+    </main>
+    <footer>
+      Mini Projet Technologies Web — Mohamed Aziz Ben Dhia<br />
+      -Encadrante Mme Jarraya-
+    </footer>
+  </body>
+</html>
