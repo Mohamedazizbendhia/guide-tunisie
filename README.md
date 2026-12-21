@@ -2,8 +2,7 @@
 
 Mini projet **Technologies Web** — site vitrine de découverte touristique de la Tunisie, réalisé en HTML5 et CSS3.
 
-**Auteur :** Mohamed Aziz Ben Dhia — ESPRIT, 1A (2026–2027)  
-**Encadrante :** Mme Jarraya
+**Auteur :** Mohamed Aziz Ben Dhia — ESPRIT, 1A (2026–2027)
 
 ## Aperçu
 
