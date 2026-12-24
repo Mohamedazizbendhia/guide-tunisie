@@ -1,6 +1,6 @@
 # Guide-Tunisie
 
-Mini projet **Technologies Web** — site vitrine de découverte touristique de la Tunisie, réalisé en HTML5 et CSS3.
+Mini projet **Technologies Web** — site vitrine de découverte touristique de la Tunisie, réalisé en HTML5 et CSS3
 
 **Auteur :** Mohamed Aziz Ben Dhia — ESPRIT, 1A (2026–2027)
 
